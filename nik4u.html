@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Nikita Tai!</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        /* Kept the original beautiful background */
+        background: linear-gradient(135deg, #ff66c4, #6a5af9, #00d2ff);
+        background-size: 400% 400%;
+        animation: gradientFlow 10s ease infinite;
+        color: white;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        display: flex; /* Centers the card vertically and horizontally */
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+    @keyframes gradientFlow {
+        0%{background-position:0% 50%}
+        50%{background-position:100% 50%}
+        100%{background-position:0% 50%}
+    }
+    .card {
+        /* Removed margin-top/bottom since we are using flexbox */
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(15px);
+        padding: 50px;
+        width: 85%;
+        max-width: 600px;
+        border-radius: 25px;
+        box-shadow: 0px 10px 40px rgba(0,0,0,0.5); /* Darker shadow */
+        animation: pop 1.5s ease;
+        transition: transform 0.3s ease-in-out; /* Added transition for hover */
+        border: 2px solid rgba(255, 255, 255, 0.3); /* Slight border for depth */
+    }
+    .card:hover {
+        transform: scale(1.03) rotate(-1deg); /* Subtle rotation and scaling on hover */
+    }
+    @keyframes pop {
+        0% {transform: scale(0.8); opacity: 0;}
+        100% {transform: scale(1); opacity: 1;}
+    }
+    h1 {
+        font-size: 55px;
+        margin-bottom: 10px;
+        font-weight: 700; /* Made the text bolder */
+        text-shadow: 0 0 15px rgba(255,255,255,0.9);
+    }
+    .emoji {
+        font-size: 70px;
+        animation: bounce 1.5s infinite;
+    }
+    @keyframes bounce {
+        0%,100% {transform: translateY(0);}
+        50% {transform: translateY(-10px);}
+    }
+    p {
+        font-size: 22px;
+        margin-top: 15px;
+        line-height: 1.5;
+        font-weight: 300;
+    }
+    .signature {
+        margin-top: 30px;
+        font-size: 18px; /* Slightly larger signature */
+        font-weight: 600;
+        color: #fff; /* Ensuring signature text is white */
+        opacity: 1;
+        text-shadow: 0 0 5px rgba(0,0,0,0.5);
+    }
+    /* New styles for the image (250px x 250px PERFECT SQUARE) */
+    .birthday-image {
+        width: 250px; /* Square width */
+        height: 250px; /* Square height (must match width) */
+        border-radius: 5px; /* Slight rounded corners for the square */
+        object-fit: cover; /* Ensures the image fills the square (cropping the sides) */
+        margin: 10px auto 30px;
+        display: block;
+        /* Thicker white border and stronger pink glow for the frame */
+        box-shadow: 0 0 0 10px rgba(255, 255, 255, 0.5), 0 0 30px rgba(255, 102, 196, 0.9);
+        border: 2px solid white; /* Solid white inner border */
+    }
+</style>
+</head>
+<body>
+    <div class="card">
+        <h1>🎉 Happy Birthday Nikita Tai! 🎉</h1>
+        
+        <img src="https://i.ibb.co/qYkqC41f/IMG-20251125-184927.jpg" alt="A celebratory image for Nikita Tai" class="birthday-image">
+        
+        <div class="emoji">💖✨🎂🥳</div>
+        
+        <p>Wishing you a beautiful year full of growth, joy, surprises, and success!</p>
+        <p>Your energy, smile, and vibe deserve all the good things in life.</p>
+        <p>From your favorite Web Developer... Enjoy your special day!Aur party tho banti hai!😄💛</p>
+        <p class="signature">— Made with ❤️ by Shivam</p>
+    </div>
+</body>
+</html>
